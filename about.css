@@ -1,0 +1,27 @@
+.about {
+    padding: 60px 0 80px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about h2 {
+    font-size: 36px;
+    color: #8a4e1d;
+    margin-bottom: 25px;
+}
+
+.about p {
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #4A3F2C;
+}
+
+.about-back {
+    display: inline-block;
+    background: #865318;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+}

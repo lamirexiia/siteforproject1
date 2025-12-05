@@ -1,0 +1,80 @@
+/* убираем белые поля и фон внутри iframe */
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #D9A255;              /* как на основном сайте */
+    font-family: "Monomakh", system-ui;
+}
+
+/* сам блок калькулятора */
+.simple-calculator {
+    background: #f8e3c0;
+    border: 3px solid #b26f1d;
+    border-radius: 12px;
+    padding: 14px 10px;               /* компактнее */
+    margin: 0 auto;
+    max-width: 1100px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+}
+
+/* заголовок */
+.simple-title {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #865318;
+}
+
+/* подписи к полям */
+.simple-form .form-label {
+    font-size: 16px;
+    color: #4A3F2C;
+    margin-bottom: 4px;
+}
+
+/* поля ввода и селект */
+.simple-form .form-control,
+.simple-form .form-select {
+    border-radius: 8px;
+    border: 2px solid #b26f1d;
+    background: #fff7e6;
+    padding: 4px 8px;
+    font-size: 15px;
+}
+
+.simple-form .form-control:focus,
+.simple-form .form-select:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(178, 111, 29, 0.35);
+    border-color: #8f3e18;
+}
+
+/* уменьшаем расстояние между строками формы */
+.simple-form .row.g-3 {
+    row-gap: 8px;
+}
+
+/* кнопка "Рассчитать" */
+.calc-btn {
+    background: #865318;
+    color: #f3e5c7;
+    padding: 8px 22px;
+    border-radius: 8px;
+    border: 3px solid #d9a255;
+    font-size: 16px;
+    transition: 0.25s ease;
+}
+
+.calc-btn:hover {
+    background: #8f3e18;
+    transform: scale(1.03);
+    cursor: pointer;
+}
+
+.result-box {
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 2px dashed #b26f1d;
+    font-size: 18px;
+    color: #4A3F2C;
+}

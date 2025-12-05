@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вход / Регистрация</title>
+
+    <!-- ТОЛЬКО твой CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+<div class="wrapper">
+    <header class="container">
+        <span class="logo">logo</span>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="#">Карта странствий</a></li>
+                <li><a href="#">Пути поспешные</a></li>
+                <li><a href="#">Речи путников</a></li>
+                <li class="active"><a href="login.html">Вход</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Блок с формой в рамке -->
+    <div class="auth-wrapper">
+        <div class="auth-box">
+            <h2>Регистрация путника</h2>
+
+            <form>
+                <label>
+                    Логин
+                    <input type="text" name="username" placeholder="Введите логин" required>
+                </label>
+
+                <label>
+                    Email
+                    <input type="email" name="email" placeholder="Введите email" required>
+                </label>
+
+                <label>
+                    Пароль
+                    <input type="password" name="password" placeholder="Введите пароль" required>
+                </label>
+
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-left">
+                <h4>Контакты</h4>
+                <p>Телефон: +7 (900) 123-45-67</p>
+                <p>Email: pelena-rusi@mail.ru</p>
+                <p>Адрес: г. Коломна, ул. Посадская, 12</p>
+            </div>
+
+            <div class="footer-right">
+                <h4>Мы в соцсетях</h4>
+                <p>VK: vk.com/pelena_rusi</p>
+                <p>Telegram: @pelena_rusi</p>
+            </div>
+        </div>
+    </footer>
+</div>
+</body>
+</html>

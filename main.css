@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Jacquard+12&family=Jacquard+24&family=Monomakh&family=UnifrakturCook:wght@700&family=UnifrakturMaguntia&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Monomakh", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    background: #D9A255;
+
+}
+a {
+    text-decoration: none;
+
+}
+
+img{
+    max-width: 100%;
+}
+
+.wrapper {
+    background:#D9A255;
+    width: 100%;
+}
+
+.container {
+ width: 1400px;
+ margin: 0 auto;   
+}
+
+header {
+    padding: 50px 0;
+    display: flex;               /* заменяем float на flex */
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .logo {
+    width: 120px;      /* размер логотипа — меняй под себя */
+    height: auto;     /* сохраняет пропорции */
+    display: block;   /* убирает лишние отступы */
+}
+    
+
+
+/* ul перестал нормально работать из-за bootstrap */
+header nav ul {
+    display: flex !important;       /* принудительно */
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;                      /* расстояние между пунктами */
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+/* пункты меню */
+header nav ul li {
+    display: block;               
+    font-size: 20px;
+    font-weight: 400;
+}
+
+/* ссылки */
+header nav ul li a {
+    color: #935a09;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+header nav ul li a:hover {
+    color: #8f3e18;
+}
+
+/* активный пункт */
+header nav ul li.active::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 5px;
+    background: #7D5F34;
+    border-radius: 10px;
+    margin: 3px auto 0;
+}
+
+/* кнопка справа */
+header nav ul li.btn a {
+    background: #865318;    /* твой коричневый фон */
+    color: #D9A255;         /* нужный цвет текста */
+    padding: 9px 17px;
+    border-radius: 5px;
+    transition: all 300ms ease;
+    font-size: 20px;
+}
+
+
+header nav ul li.btn a:hover {
+    background: #8f3e18;
+}
+
+
+.hero--info h2{
+    color: #f3e5c7;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.hero--info h3{
+    color: #f3e5c7;
+    font-size: 48px;
+    font-weight: 600;
+}
+
+.hero--info .btn {
+    background: rgba(0,0,0,0.25);
+    color: #b77f5f;
+    padding: 12px 30px;
+    font-size: 24px;
+    font-family: "Pochaevsk", serif;
+    border: 4px solid #b77f5f;
+    border-radius: 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+
+.hero--info .btn:hover {
+    cursor: pointer;
+    transform: scale(1.08);
+}
+
+
+
+/* Секция с картинками*/
+.spisok {
+    padding-top: 50px;
+}
+.spisok h4{
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.spisok .see-all {
+    color: #8f3e18;
+    background: #D9A255;
+    border-radius: 15px;
+    padding: 12px 23px;
+    float: right;
+    display: block;
+    transition: 500ms ease;
+}
+
+.spisok .ways {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 50px 0;
+}
+
+.spisok .ways span {
+    display:block;
+    text-align: center;
+    margin-top: 20;
+}
+/* картинки */
+.spisok .ways {
+    display: flex;
+    flex-wrap: nowrap;           
+    gap: 85px;
+    justify-content: center;     
+    margin-top: 20px;
+    padding-bottom: 10px;
+}
+
+/* Один блок с картинкой и подписью */
+.spisok .block {
+    width: 260px;                     
+    text-align: center;
+    font-family: "Monomakh", system-ui;
+    flex-shrink: 0;              /* запрещаем блоку сжиматься — важно! */
+}
+
+/* Мини-рамка для изображения */
+.spisok .block img {
+    width: 300px;                     
+    height: 180px;
+    object-fit: cover;               
+    border: 4px solid #b26f1d;       
+    border-radius: 12px;             
+    background: #fff;                 
+    display: block;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+}
+
+/* Текст под изображением */
+.spisok .block span {
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+
+/* --- Отзывы --- */
+.reviews {
+    padding: 60px 0;
+}
+
+.reviews h3 {
+    font-size: 32px;
+    color: #8a4e1d;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.review-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.review {
+    background: #f8e3c0;
+    padding: 20px;
+    border-radius: 12px;
+    width: 30%;
+    border: 3px solid #b26f1d;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+}
+
+.review p {
+    font-size: 18px;
+    line-height: 1.5;
+    color: #4A3F2C;
+}
+
+.review span {
+    display: block;
+    margin-top: 15px;
+    font-size: 16px;
+    color: #865318;
+    font-style: italic;
+    text-align: right;
+}
+
+
+/* --- Футер (контакты) --- */
+
+.footer {
+    background: #c08841;
+    padding: 40px 0;
+    margin-top: 60px;
+    border-top: 4px solid #b26f1d;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    color: #4A3F2C;
+}
+
+.footer h4 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 380px; /* регулируй высоту баннера */
+    background: url("les.png") center/cover no-repeat;
+    display: flex;
+    align-items: center;   /* выравнивание текста по вертикали */
+}
+
+/* затемнение */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.25); 
+    z-index: 1;
+}
+
+/* контейнер и текст поверх затемнения */
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero--info {
+    width: 100%;
+    text-align: center;
+}
+
+.calc-frame {
+    width: 100%;
+    height: 450px; /* подгони под размер calc.html */
+    border: none;
+    margin: 40px 0;
+}
